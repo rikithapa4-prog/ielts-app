@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS पाठशाला</title>
+<style>
+:root{--bg:#f3f7f6;--card:#fff;--ink:#14302c;--main:#0f6b5c;--hi:#ffe27a;--line:#cbdcd8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1d1b;--card:#172a27;--ink:#e7f2ef;--main:#52c7b0;--hi:#5c4b00;--line:#2d4743}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,"Noto Sans Devanagari",sans-serif}
+header,main{max-width:760px;margin:auto;padding:12px 16px}
+h1{color:var(--main);margin:8px 0}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+button,input,textarea{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:8px;padding:6px 12px}
+button{cursor:pointer}
+nav button.on{background:var(--main);border-color:var(--main);color:var(--bg)}
+section{display:none}section.on{display:block}
+details{background:var(--card);border-left:5px solid var(--main);padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+mark{background:var(--hi);color:inherit}
+input{width:100%;max-width:240px}
+textarea{width:100%;min-height:200px}
+.ok{border-color:#1a9c4b}.no{border-color:#d33}
+</style>
+</head>
+<body>
+<header>
+<h1>IELTS पाठशाला</h1>
+<nav>
+<button data-t="home" class="on">घर</button><button data-t="reading">Reading</button><button data-t="writing">Writing</button><button data-t="speaking">Speaking</button><button data-t="listening">Listening</button>
+</nav>
+</header>
+<main>
+
+<section id="home" class="on">
+<h2>नमस्ते! बिस्तारै सुरु गरौं</h2>
+<p>दिनको ३० मिनेट: एउटा पाठ पढ्नुहोस्, अभ्यास गर्नुहोस्, गल्ती किन भयो हेर्नुहोस्।</p>
+<p>Reading: ६० मिनेट, ४० प्रश्न। Writing: ६० मिनेट, २ वटा काम। Speaking: ११–१४ मिनेट। Listening: करिब ३० मिनेट, ४० प्रश्न।</p>
+<p>यो Academic अभ्यास एप हो। यहाँका अभ्यास नयाँ बनाइएका हुन्, आधिकारिक प्रश्न होइनन्।</p>
+</section>
+
+<section id="reading">
+<h2>Reading</h2>
+<p><b>तीन कदम:</b> १) Skim: शीर्षक र हरेक अनुच्छेदको पहिलो वाक्य पढ्ने। २) प्रश्नको मुख्य शब्द (नाम, अंक) छान्ने। ३) Scan: त्यो शब्द वा उस्तै अर्थको शब्द खोज्ने।</p>
+<details open><summary>Passage 1: True / False / Not Given</summary>
+<p>Tea was first grown in China. It reached Europe in the 1600s. At first it was very expensive, so only rich people drank it.</p>
+<p>सूत्र: अर्थ मिल्यो = True। उल्टो भयो = False। कुरै भनिएको छैन = Not Given। (True, False वा NG लेख्नुहोस्)</p>
+<p>1. Tea was cheap when it arrived in Europe.<br><input data-a="false"></p>
+<p>2. Europeans added milk to tea.<br><input data-a="ng|not given"></p>
+<button class="chk">उत्तर जाँच्ने</button></details>
+<details><summary>Passage 2: Matching Headings</summary>
+<p>A. Bees carry pollen from flower to flower. Without them, many fruits would not grow.</p>
+<p>i. How bees make honey<br>ii. Why bees matter to farming<br>iii. Dangers to bees</p>
+<p>सूत्र: एउटा शब्द होइन, पूरै अनुच्छेदको मुख्य कुरा मिलाउने। उत्तर: i, ii वा iii</p>
+<p>Paragraph A: <input data-a="ii"></p>
+<button class="chk">उत्तर जाँच्ने</button></details>
+<details><summary>Passage 3: Fill in the blanks</summary>
+<p>Scientists believe that regular sleep improves memory, because the brain organises new information at night.</p>
+<p>सूत्र: खाली ठाउँमा कस्तो शब्द (noun, verb) चाहिन्छ सोच्ने, अनि passage कै शब्द सार्ने।</p>
+<p>Sleeping regularly helps a person's <input data-a="memory"> (ONE WORD)</p>
+<button class="chk">उत्तर जाँच्ने</button></details>
+</section>
+
+<section id="writing">
+<h2>Writing</h2>
+<p><mark>जोड्ने वाक्यांश सम्झनुहोस्, पूरै निबन्ध होइन।</mark> रटेको निबन्धले अंक घटाउँछ।</p>
+<details open><summary>Task 1: कम्तीमा 150 शब्द, करिब 20 मिनेट</summary>
+<p>१) Introduction: The <b>[chart]</b> shows <b>[what]</b> in <b>[place]</b> between <b>[year]</b> and <b>[year]</b>.<br>
+२) Overview: Overall, <b>[biggest trend]</b>, while <b>[second trend]</b>.<br>
+३) Details 1: In <b>[year]</b>, <b>[item]</b> stood at <b>[number]</b>.<br>
+४) Details 2: By contrast, <b>[item]</b> rose/fell to <b>[number]</b>.</p></details>
+<details><summary>Task 2: कम्तीमा 250 शब्द, करिब 40 मिनेट (Task 1 भन्दा दोब्बर महत्त्व)</summary>
+<p>१) Introduction: It is often argued that <b>[topic]</b>. I agree/disagree because <b>[reason 1]</b> and <b>[reason 2]</b>.<br>
+२) Body 1: Firstly, <b>[reason 1]</b>. This is because <b>[explain]</b>. For example, <b>[example]</b>.<br>
+३) Body 2: Secondly, <b>[reason 2]</b>. As a result, <b>[effect]</b>. For instance, <b>[example]</b>.<br>
+४) Conclusion: In conclusion, I believe <b>[opinion]</b> due to <b>[two reasons]</b>.</p>
+<p>यो ढाँचा "agree or disagree" प्रश्नका लागि हो। अरू प्रकारमा प्रश्नअनुसार बदल्नुपर्छ।</p></details>
+<p>यहाँ लेख्नुहोस् (आफैं save हुन्छ):</p>
+<textarea id="essay"></textarea>
+<p>शब्द: <b id="wc">0</b></p>
+</section>
+
+<section id="speaking">
+<h2>Speaking</h2>
+<p><b>उत्तर लम्ब्याउने सूत्र (AREA):</b> Answer, Reason, Example, Alternative.<br>"Yes, I like music <mark>because</mark> it relaxes me. <mark>For example</mark>, I listen at night. <mark>But</mark> when I study, I prefer silence."</p>
+<details open><summary>Part 1: आफ्नो बारेमा (4–5 मिनेट)</summary><p>Do you work or study? What do you like about your hometown?<br>२–३ वाक्यमा जवाफ दिनुहोस्।</p></details>
+<details><summary>Part 2: Cue Card</summary>
+<p><b>Describe a person who helped you.</b> Say who the person is, how you know them, what they did, and explain how you felt.</p>
+<p>१ मिनेट तयारी, १–२ मिनेट बोल्ने (२ मिनेटसम्म बोल्ने कोसिस गर्नुहोस्)।</p>
+<p>नआए कथा बनाउनुहोस्: Who, When, Where, Problem, Help, Feeling.<br>"I'd like to talk about my neighbour, Sita. Last year, when I was ill, she..."</p>
+<button data-s="60">तयारी 60s</button> <button data-s="120">बोल्ने 120s</button> <b id="time"></b></details>
+<details><summary>Part 3: गहिरो छलफल (4–5 मिनेट)</summary><p>Why do people help strangers?<br>ढाँचा: "I think... The main reason is... For instance... However..."</p></details>
+<p><b>Band बढाउन:</b> नरोकी बोल्ने, नयाँ शब्द सही ठाउँमा प्रयोग गर्ने, सरल र जटिल वाक्य मिसाउने, स्पष्ट उच्चारण गर्ने। आफ्नो आवाज record गरेर सुन्नुहोस्।</p>
+</section>
+
+<section id="listening">
+<h2>Listening</h2>
+<p><b>ट्रिक:</b> अडियो सुन्नुअघि प्रश्न पढ्ने, उत्तर कस्तो होला अनुमान गर्ने। अडियो एकपटक मात्र सुनेर अभ्यास गर्ने। वक्ताले उत्तर सच्याउन सक्छ ("No, sorry, ...")।</p>
+<div id="ls"></div>
+<p>आफ्नै MP3 बजाउन:<br><input type="file" id="file" accept="audio/*"></p>
+<audio id="au" controls style="width:100%"></audio>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const L=[
+["Section 1: फोनमा कुराकानी","Hello, I want to join the library. My name is Rai, that is R, A, I. The fee is fifteen pounds. No, sorry, it is twelve pounds.","Fee: £ ___","12|twelve"],
+["Section 2: एक जनाको जानकारी","Welcome to City Park. The cafe is next to the lake, and it opens at nine.","The cafe is next to the ___","lake"],
+["Section 3: विद्यार्थीहरूको छलफल","What is our project topic? I suggested water, but the teacher prefers energy. Fine, energy it is.","Project topic: ___","energy"],
+["Section 4: लेक्चर","Today we discuss deserts. A desert is defined by very little rainfall, not by high temperature.","A desert has very little ___","rainfall"]];
+$('#ls').innerHTML=L.map((x,i)=>`<details><summary>${x[0]}</summary><p><button class="play" data-i="${i}">▶ सुन्ने</button> <button class="stop">■ रोक्ने</button></p><p>${x[2]} <input data-a="${x[3]}"></p><button class="chk">उत्तर जाँच्ने</button><details><summary>Transcript (पछि मात्र हेर्ने)</summary><p>${x[1]}</p></details></details>`).join('');
+document.addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;
+if(b.dataset.t){$$('nav button').forEach(n=>n.classList.toggle('on',n===b));$$('section').forEach(s=>s.classList.toggle('on',s.id===b.dataset.t));speechSynthesis?.cancel()}
+if(b.classList.contains('chk'))b.parentElement.querySelectorAll('input[data-a]').forEach(i=>{const ok=i.dataset.a.split('|').includes(i.value.trim().toLowerCase());i.className=ok?'ok':'no';let m=i.nextElementSibling;if(!m||m.tagName!=='SMALL'){m=document.createElement('small');i.after(m)}m.textContent=ok?' ✅ सही':' ❌ सही उत्तर: '+i.dataset.a.split('|')[0]});
+if(b.classList.contains('play')){if(!window.speechSynthesis)return alert('Chrome browser प्रयोग गर्नुहोस्');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(L[b.dataset.i][1]);u.lang='en-GB';u.rate=.85;speechSynthesis.speak(u)}
+if(b.classList.contains('stop'))window.speechSynthesis?.cancel();
+if(b.dataset.s){clearInterval(window.t);let n=+b.dataset.s;const show=()=>$('#time').textContent=n?n+'s':'समय सकियो!';show();window.t=setInterval(()=>{n--;show();if(!n)clearInterval(window.t)},1000)}
+});
+const es=$('#essay'),count=()=>$('#wc').textContent=es.value.trim().split(/\s+/).filter(Boolean).length;
+try{es.value=localStorage.getItem('essay')||''}catch(e){}
+count();
+es.oninput=()=>{count();try{localStorage.setItem('essay',es.value)}catch(e){}};
+$('#file').onchange=e=>{const f=e.target.files[0];if(f)$('#au').src=URL.createObjectURL(f)};
+</script>
+</body>
+</html>
